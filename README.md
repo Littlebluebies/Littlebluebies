@@ -9,7 +9,7 @@
 <br/>
 
 <a href="mailto:thanakornpengklin@gmail.com"><img src="https://img.shields.io/badge/Email-thanakornpengklin%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="MY_RESUME_LINK"><img src="https://img.shields.io/badge/CV-My_Resume-161B22?style=flat-square&logo=googledrive&logoColor=white" /></a>
+<a href="https://drive.google.com/file/d/1Wanm8cGkClHhrz1isE-hHBoIn27UA6ba/view?usp=sharing"><img src="https://img.shields.io/badge/CV-My_Resume-161B22?style=flat-square&logo=googledrive&logoColor=white" /></a>
 
 </div>
 
